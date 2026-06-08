@@ -1,0 +1,3 @@
+[console_scripts]
+alarm = alarm_clock:alarm_cmd
+alarm-clock = alarm_clock:main

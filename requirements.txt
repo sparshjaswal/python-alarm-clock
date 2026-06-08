@@ -1,0 +1,7 @@
+# Alarm Clock CLI - Python dependencies
+# All core functionality uses the Python standard library.
+# No third-party packages are required.
+
+# Optional: install for development / testing
+# pytest>=7.0
+# pytest-cov>=4.0
